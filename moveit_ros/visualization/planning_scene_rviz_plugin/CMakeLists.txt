@@ -44,4 +44,9 @@ if(BUILD_TESTING)
                   test/test_planning_scene_display.cpp)
   target_link_libraries(test_planning_scene_display
                         moveit_planning_scene_rviz_plugin_core)
+
+  ament_add_gtest(test_planning_scene_display_updates
+                  test/test_planning_scene_display_updates.cpp)
+  target_link_libraries(test_planning_scene_display_updates
+                        moveit_planning_scene_rviz_plugin_core)
 endif()
